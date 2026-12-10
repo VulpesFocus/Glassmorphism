@@ -1,6 +1,6 @@
 # Glassmorphism Card 🦊
 
-Eine moderne Visitenkarte mit Platzhaltertext die mit `HTML` und `CSS` geschrieben wurde.
+Eine moderne `Visitenkarte` / Landing-Page im `Glassmorphism-Design`, die mit `HTML` und `CSS` umgesetzt wurde.
 
 ## Features
 - Fade-in-Animation beim Laden
