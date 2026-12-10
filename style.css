@@ -1,0 +1,183 @@
+html, body 
+{
+  min-height: 100vh;
+  margin: 0;
+}
+
+body 
+{
+    background-image: url(sky.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;   
+    min-height: 100dvh;
+    margin: 0;
+}
+
+
+.Glass
+{
+    width: 25%;
+    width: clamp(300px, 50%, 600px);
+    border-radius: 50px;
+    padding: 30px 50px;
+
+    background-color: rgba(125, 125, 125, 0.2);
+    backdrop-filter: blur(8px);
+
+    border-top: 2px solid rgba(125, 125, 125, 0.3);
+    border-left: 2px solid rgba(125, 125, 125, 0.3);
+    box-shadow: rgb(0, 0, 0, 0.25);
+    color: white; 
+    animation: flyIn 0.8s ease-out;
+}
+
+.circle-img
+{
+    border: rgba(91, 100, 164, 0.7) 2px solid; 
+    background-color: rgb(94, 99, 136);
+    border-radius: 50%;
+    width: clamp(100px, 30%, 200px);
+    height: auto; 
+    aspect-ratio: 1; /* Seitenverhältnis */
+    margin-top: clamp(20px, 5vh, 100px);
+
+    background-image: url(Logo.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    align-self: center;
+
+    display: flex;
+    justify-self: center;
+    transition: transform 0.3s ease;
+}
+
+.circle-img:hover 
+{
+    transform: rotate(10deg);
+}
+
+@keyframes flyIn 
+{
+    from
+    {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+
+    to 
+    {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.title
+{
+    font-family: system-ui, sans-serif;
+    font-weight: bolder;
+    text-align: center;
+    margin-top: 70px;
+}
+
+p
+{
+    margin-top: 40px;
+    font-size: 23px;
+    text-align: left;
+    font-family: Bahnschrift, 'DIN Alternate', 'Franklin Gothic Medium', 'Nimbus Sans Narrow', sans-serif-condensed, sans-serif;
+    font-weight: normal;
+    margin-bottom: 1rem;
+}
+
+.btn 
+{
+    width: 22%;
+    height: 4.5dvh;
+
+    border-radius: 10px;
+    background-color: transparent;
+    border: white 2px solid; 
+    color: white; 
+    font-size: 17px;
+
+    margin-top: 20px;
+    display: flex;
+    justify-self: center;
+    animation: pulsieren 2s infinite ease-in-out;
+}
+
+@keyframes pulsieren
+{
+    0%
+    {
+        transform: scale(1);
+    }
+    50%
+    {
+        transform: scale(1.05);
+    }
+    100%
+    {
+        transform: scale(1);
+    }
+}
+
+
+@media only screen and (max-width:500px)
+{
+    .Glass 
+    {
+        width: 85%; 
+        height: auto; 
+        padding: 20px;
+        border-radius: 30px;
+    }
+
+    p 
+    { 
+        font-size: 16px; 
+        text-align: left; 
+    }
+
+    .circle-img 
+    { 
+        margin-top: 10px; 
+        width: 40%; 
+        height: 15dvh;
+    }
+
+    .btn 
+    {
+        width: 60%; 
+    }   
+}
+
+@media only screen and (min-width:501px) and (max-width:768px)
+{
+    .Glass 
+    {
+        width: 60%; 
+        height: auto; 
+        padding: 20px 30px; 
+    }
+
+    p 
+    {
+        font-size: 18px; 
+    }
+
+    .circle-img
+    {
+        margin-top: 50px; 
+        width: 45%; 
+    }
+
+    .btn 
+    {
+        width: 40%; 
+    }
+}
