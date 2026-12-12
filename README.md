@@ -2,6 +2,8 @@
 
 Eine moderne `Visitenkarte` / Landing-Page im `Glassmorphism-Design`, die mit `HTML` und `CSS` umgesetzt wurde.
 
+![Screenshot](image.png)
+
 ## Features
 - Fade-in-Animation beim Laden
 - Hover-Effekt auf dem Logo
